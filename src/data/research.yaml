@@ -10,7 +10,7 @@
 - id: punishment
   order: 3
   title: Punishment
-  description: Why norms sometimes fail to emerge, who is willing to sanction violations, and when enforcement is expected or withheld ("guarded absence").
+  description: Who is willing to sanction norm violations, when enforcement is expected or withheld, and when peer punishment promotes social tipping.
 - id: climate
   order: 4
   title: Climate action and social tipping
