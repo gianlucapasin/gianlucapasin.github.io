@@ -10,7 +10,7 @@ const highlight = (s: string) => s.split(/(Pasin, G\. ?L\.)/);
     {papers.map(({ data }) => (
       <li>
         {highlight(data.authors).map((part) => part.startsWith('Pasin') ? <span class="me">{part}</span> : part)}
-        {' '}{data.url ? <a href={data.url}>{data.title}</a> : data.title}.
+        {' '}{data.url ? <a href={data.url}>{data.title}</a> : data.title}{/[?!]$/.test(data.title) ? "" : "."}
         {' '}<span class="tag">{data.status}</span>
       </li>
     ))}
